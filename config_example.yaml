@@ -1,0 +1,160 @@
+# Example configuration for estimate_leaf_area.py.
+#
+# Edit this file before final analysis. The example ROIs are placeholders:
+# use debug images to measure real pot positions for each camera.
+
+pot_diameter_inches: 4.0
+
+# Coordinate options:
+# - pixels: ROI values are [x, y, width, height] in image pixels.
+# - fraction: ROI values are fractions of image width/height, useful when
+#   selected images have consistent framing but different resolutions.
+coordinate_units: pixels
+
+# If pot_diameter_pixels is missing, the script estimates it from the shorter
+# ROI side divided by this multiplier. For final results, set explicit
+# pot_diameter_pixels per camera or per pot whenever possible.
+roi_diameter_multiplier: 1.0
+
+segmentation:
+  # Default method:
+  # - grabcut: use HSV/ExG/red thresholds as sure plant seeds, then refine the
+  #   plant boundary with OpenCV GrabCut inside the pot ROI.
+  # - threshold: use only the hard color threshold mask.
+  # GrabCut is slower but usually captures full leaf edges better and rejects
+  # pot/tray/background pixels more reliably.
+  method: grabcut
+
+  # Broad lettuce-green thresholds in HSV. Tune these if masks miss leaves
+  # under your greenhouse lighting or include too much background.
+  hsv_green_lower: [25, 35, 30]
+  hsv_green_upper: [95, 255, 255]
+
+  # Excess Green Index: 2*G - R - B. Increase to reject background, decrease
+  # to capture pale leaves.
+  excess_green_threshold: 20.0
+
+  # Green-branch color guards. These keep cyan/blue rails or labels from being
+  # accepted by the broad HSV range while still allowing yellow-green lettuce.
+  green_min_g_over_b: 0.88
+  green_min_g_over_r: 0.76
+  reject_blue_cyan: true
+  blue_cyan_hue_min: 78
+  blue_cyan_hue_max: 112
+  blue_cyan_min_b_over_g: 0.82
+  blue_cyan_min_b_over_r: 1.08
+
+  # Red/purple lettuce is not captured by Excess Green, so the script has a
+  # separate conservative red-leaf branch. These thresholds intentionally reject
+  # many brown/black pot and tray pixels. If red cultivars are missed, lower
+  # the value/saturation limits slightly; if pots or soil are included, raise
+  # red_lab_a_min or lower red_lab_b_max.
+  enable_red_leaf_detection: true
+  hsv_red_lower_1: [0, 48, 58]
+  hsv_red_upper_1: [18, 255, 255]
+  hsv_red_lower_2: [145, 48, 58]
+  hsv_red_upper_2: [179, 255, 255]
+  red_lab_a_min: 135
+  red_lab_b_max: 136
+  red_min_chroma: 18
+
+  # "or" is more inclusive; "and" is stricter.
+  combine_hsv_and_exg: or
+
+  morph_kernel_size: 5
+  morph_open_iterations: 1
+  morph_close_iterations: 1
+  min_leaf_contour_area_pixels: 50
+  max_leaf_contour_area_fraction: 0.90
+
+  # Seeded GrabCut settings. The color mask provides sure plant seeds; a
+  # broader candidate region lets GrabCut recover missed leaf margins. If masks
+  # leak into pots or tray edges, reduce the dilation values or increase
+  # grabcut_candidate_min_chroma. If masks miss leaf edges, increase
+  # grabcut_seed_dilate_pixels or grabcut_candidate_dilate_pixels slightly.
+  grabcut_iterations: 4
+  grabcut_min_seed_pixels: 25
+  grabcut_seed_erode_pixels: 3
+  grabcut_seed_dilate_pixels: 11
+  grabcut_candidate_dilate_pixels: 13
+  grabcut_background_dilate_pixels: 7
+  grabcut_background_border_fraction: 0.04
+  grabcut_candidate_min_saturation: 22
+  grabcut_candidate_min_value: 35
+  grabcut_candidate_min_chroma: 10
+  grabcut_force_include_color_seed: true
+
+reliability:
+  min_blur_laplacian_variance: 40.0
+  min_leaf_area_fraction_roi: 0.001
+  max_leaf_area_fraction_roi: 0.85
+  min_segmentation_confidence: 0.25
+
+  # Outlier filter compares reliable measurements with nearby days for the
+  # same camera/pot. It only flags strong outliers when enough neighbors exist.
+  enable_outlier_filter: true
+  outlier_window_days: 5
+  outlier_min_neighbors: 3
+  outlier_mad_threshold: 5.0
+  outlier_min_absolute_sq_in: 2.0
+  outlier_min_relative_change: 0.60
+
+auto_detection:
+  # Used only for cameras with no configured pots. The default detects circular
+  # pot rims first, then falls back to green connected components if needed.
+  # Auto-detected rows are marked unreliable so they do not enter cultivar
+  # summaries until manual ROIs/cultivars are configured.
+  enabled: true
+  method: hough_circles
+  max_auto_pots: 36
+  pot_roi_padding_pixels: 8
+  min_center_distance_pixels:
+  min_pot_radius_pixels:
+  max_pot_radius_pixels:
+  hough_dp: 1.2
+  hough_param1: 100
+  hough_param2: 45
+
+  # Green-component fallback settings.
+  padding_pixels: 20
+  min_contour_area_pixels: 500
+
+cameras: {}
+
+# Copy entries from this template into `cameras:` after measuring real ROIs in
+# the debug images. Keep mapping_verified false until the ROIs and scale are
+# checked; set it to true only when final measurements should be trusted.
+camera_mapping_template:
+  camera_01:
+    coordinate_units: pixels
+    mapping_verified: false
+    # If all pots in a camera have the same apparent pot diameter, set it once
+    # here. Override per pot only when needed.
+    pot_diameter_pixels: 72
+    pots:
+      - pot_id: C01_P01
+        cultivar: Hydrolique
+        roi: [10, 40, 90, 90]
+      - pot_id: C01_P02
+        cultivar: Rabello
+        roi: [105, 40, 90, 90]
+      - pot_id: C01_P03
+        cultivar: Sungari
+        roi: [200, 40, 90, 90]
+
+  camera_02:
+    # Fractional ROIs are easier to reuse when images have consistent framing
+    # but different resolutions. These values are examples only.
+    coordinate_units: fraction
+    mapping_verified: false
+    pot_diameter_pixels: 72
+    pots:
+      - pot_id: C02_P01
+        cultivar: Rabello
+        roi: [0.02, 0.08, 0.14, 0.18]
+      - pot_id: C02_P02
+        cultivar: Sungari
+        roi: [0.17, 0.08, 0.14, 0.18]
+      - pot_id: C02_P03
+        cultivar: Hydrolique
+        roi: [0.32, 0.08, 0.14, 0.18]

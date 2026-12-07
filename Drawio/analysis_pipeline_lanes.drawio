@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" agent="Claude" version="24.0.0">
+  <diagram id="pipeline-swimlane" name="Light-to-growth pipeline">
+    <mxGraphModel dx="1422" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Light-to-growth data and processing pipeline" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=19;fontStyle=1;fontColor=#2B3138;" vertex="1" parent="1">
+          <mxGeometry x="70" y="52" width="700" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="laneTop" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F2F6FB;strokeColor=#C7D4E2;strokeWidth=1;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="110" width="1160" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="laneTopLabel" value="FORCING &amp; CONTROL" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#5C6B7A;letterSpacing=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="118" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="laneBot" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8F5FA;strokeColor=#DCD2E2;strokeWidth=1;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="330" width="900" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="laneBotLabel" value="IMAGING, PHENOTYPING &amp; MODELING" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#6E5C7A;letterSpacing=1;" vertex="1" parent="1">
+          <mxGeometry x="338" y="338" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="A" value="&lt;b style=&quot;font-size:14px;&quot;&gt;Weather and sunlight&lt;br&gt;prediction&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DCE7F7;strokeColor=#4A78B5;strokeWidth=1.4;fontColor=#22344A;fontFamily=Helvetica;fontSize=12;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="155" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="B" value="&lt;b style=&quot;font-size:14px;&quot;&gt;PPFD/DLI lighting&lt;br&gt;controller&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#D8EBD9;strokeColor=#5A9A60;strokeWidth=1.4;fontColor=#1F3D26;fontFamily=Helvetica;fontSize=12;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="155" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="C" value="&lt;b style=&quot;font-size:14px;&quot;&gt;LED actuation and&lt;br&gt;sensor feedback&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F6ECCB;strokeColor=#C9A23A;strokeWidth=1.4;fontColor=#4A3B12;fontFamily=Helvetica;fontSize=12;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="155" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="D" value="&lt;b style=&quot;font-size:14px;&quot;&gt;Plant growth and&lt;br&gt;harvest response&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F8E0CE;strokeColor=#D38A52;strokeWidth=1.4;fontColor=#5A3318;fontFamily=Helvetica;fontSize=12;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="155" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="E" value="&lt;b style=&quot;font-size:14px;&quot;&gt;Camera growth&lt;br&gt;trajectory&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#E5DCF0;strokeColor=#8A6BB0;strokeWidth=1.4;fontColor=#37265A;fontFamily=Helvetica;fontSize=12;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="375" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="F" value="&lt;b style=&quot;font-size:14px;&quot;&gt;Dry/fresh-mass&lt;br&gt;phenotyping&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#D2EBE8;strokeColor=#4FA39A;strokeWidth=1.4;fontColor=#143F3A;fontFamily=Helvetica;fontSize=12;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="375" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="G" value="&lt;b style=&quot;font-size:14px;&quot;&gt;Light-to-growth&lt;br&gt;modeling&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F3D9DD;strokeColor=#C26A78;strokeWidth=1.4;fontColor=#591F2B;fontFamily=Helvetica;fontSize=12;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="375" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="eAB" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;strokeColor=#454B54;strokeWidth=1.6;endArrow=open;endFill=1;endSize=8;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A" target="B">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;strokeColor=#454B54;strokeWidth=1.6;endArrow=open;endFill=1;endSize=8;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="B" target="C">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCD" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;strokeColor=#454B54;strokeWidth=1.6;endArrow=open;endFill=1;endSize=8;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="C" target="D">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eEF" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;strokeColor=#454B54;strokeWidth=1.6;endArrow=open;endFill=1;endSize=8;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="E" target="F">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eFG" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;strokeColor=#454B54;strokeWidth=1.6;endArrow=open;endFill=1;endSize=8;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="F" target="G">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eBE" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;strokeColor=#454B54;strokeWidth=1.6;endArrow=open;endFill=1;endSize=8;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="B" target="E">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCF" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;strokeColor=#454B54;strokeWidth=1.6;endArrow=open;endFill=1;endSize=8;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="C" target="F">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eDG" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;strokeColor=#454B54;strokeWidth=1.6;endArrow=open;endFill=1;endSize=8;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="D" target="G">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="caption" value="Daily PPFD/DLI logs, selected camera images, and harvest measurements are merged by date, replicate, treatment, cultivar, and camera pair." style="text;html=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontStyle=2;fontColor=#5A626B;" vertex="1" parent="1">
+          <mxGeometry x="120" y="512" width="1040" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

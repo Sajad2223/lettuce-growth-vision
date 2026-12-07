@@ -1,0 +1,28 @@
+# Optional per-camera ROI for detect_plants.py
+# -------------------------------------------------------------------
+# Use this ONLY if you want to restrict detection to the experiment
+# growing area and reliably exclude background vegetation (the ivy and
+# geraniums that grow behind/above some trays, e.g. camera_05/09).
+#
+# Coordinates are in pixels on the 640x480 frames. Each camera may have
+# one or more rectangles (rect) and/or polygons (poly). Detection is kept
+# only inside the union of these shapes.
+#
+# Run with:
+#   python detect_plants.py --roi-config plant_detection_roi_example.yaml
+#
+# The values below are PLACEHOLDERS. Open an overlay from
+# plant_detection_output/overlays/<camera>/ to read off the tray corners
+# for each camera, then replace these boxes.
+
+camera_05:
+  rect:
+    - [40, 110, 620, 470]      # the three lettuce trays (excludes top flowers)
+
+camera_09:
+  poly:
+    - [[40, 120], [620, 120], [620, 470], [40, 470]]   # trays only (excludes top ivy)
+
+# camera_01:
+#   rect:
+#     - [55, 0, 600, 420]

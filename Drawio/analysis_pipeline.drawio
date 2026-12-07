@@ -1,0 +1,67 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="pipeline-fig" name="Workflow">
+    <mxGraphModel dx="2066" dy="1210" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="640" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;" value="&lt;span style=&quot;font-size:15px;letter-spacing:2px;color:#33404F;font-weight:bold;&quot;&gt;EXPERIMENTAL WORKFLOW AND DATA INTEGRATION&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="900" x="70" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;" value="&lt;span style=&quot;font-size:10.5px;color:#71808F;&quot;&gt;From sunlight prediction and lighting control to image-based growth sensing, harvest validation, and light-to-growth modeling&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="1100" x="70" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="A" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCE9F7;strokeColor=#9CBEE0;strokeWidth=1.2;shadow=1;verticalAlign=middle;align=center;spacingLeft=8;spacingRight=8;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;color:#1F3A5F;&quot;&gt;Weather and sunlight prediction&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#4A6E96;&quot;&gt;NSRDB GHI · Markov-chain PPFD forecast&lt;/span&gt;" vertex="1">
+          <mxGeometry height="104" width="250" x="70" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="B" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCEFE0;strokeColor=#9CCDA6;strokeWidth=1.2;shadow=1;verticalAlign=middle;align=center;spacingLeft=8;spacingRight=8;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;color:#1F4D2E;&quot;&gt;PPFD/DLI lighting controller&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#4C7A5C;&quot;&gt;6 strategies · LP / heuristic · 17 mol m⁻² d⁻¹ target&lt;/span&gt;" vertex="1">
+          <mxGeometry height="104" width="250" x="380" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="C" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FBF1CF;strokeColor=#E3D08C;strokeWidth=1.2;shadow=1;verticalAlign=middle;align=center;spacingLeft=8;spacingRight=8;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;color:#6B5410;&quot;&gt;LED actuation and sensor feedback&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#8A7330;&quot;&gt;PWM LEDs · 261 µmol m⁻² s⁻¹ cap · Δt = 300 s&lt;/span&gt;" vertex="1">
+          <mxGeometry height="104" width="250" x="690" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="D" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FBE3D2;strokeColor=#EBBE9C;strokeWidth=1.2;shadow=1;verticalAlign=middle;align=center;spacingLeft=8;spacingRight=8;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;color:#7A3D1A;&quot;&gt;Plant growth and harvest response&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#A0613B;&quot;&gt;3 cultivars × 2 replicates · 6 camera pairs&lt;/span&gt;" vertex="1">
+          <mxGeometry height="104" width="250" x="1000" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="E" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E8DEF4;strokeColor=#C3ADE0;strokeWidth=1.2;shadow=1;verticalAlign=middle;align=center;spacingLeft=8;spacingRight=8;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;color:#4B2C66;&quot;&gt;Camera growth trajectory&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#6E5090;&quot;&gt;12 cameras → daily leaf area&lt;/span&gt;" vertex="1">
+          <mxGeometry height="104" width="250" x="380" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="F" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#D6EEEC;strokeColor=#98CFCB;strokeWidth=1.2;shadow=1;verticalAlign=middle;align=center;spacingLeft=8;spacingRight=8;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;color:#13504F;&quot;&gt;Dry/fresh-mass phenotyping&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#3E7C7A;&quot;&gt;destructive harvest endpoints&lt;/span&gt;" vertex="1">
+          <mxGeometry height="104" width="250" x="690" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="G" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F7DEE2;strokeColor=#E3A9B3;strokeWidth=1.2;shadow=1;verticalAlign=middle;align=center;spacingLeft=8;spacingRight=8;" value="&lt;span style=&quot;font-size:13px;font-weight:bold;color:#7A2233;&quot;&gt;Light-to-growth modeling&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#A1505E;&quot;&gt;PPFD/DLI ↔ biomass · dynamic DLI&lt;/span&gt;" vertex="1">
+          <mxGeometry height="104" width="250" x="1000" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="eAB" edge="1" parent="1" source="A" style="edgeStyle=none;rounded=0;html=1;strokeColor=#5A6472;strokeWidth=1.7;endArrow=classicThin;endFill=1;endSize=9;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jettySize=auto;" target="B">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eBC" edge="1" parent="1" source="B" style="edgeStyle=none;rounded=0;html=1;strokeColor=#5A6472;strokeWidth=1.7;endArrow=classicThin;endFill=1;endSize=9;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jettySize=auto;" target="C">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCD" edge="1" parent="1" source="C" style="edgeStyle=none;rounded=0;html=1;strokeColor=#5A6472;strokeWidth=1.7;endArrow=classicThin;endFill=1;endSize=9;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jettySize=auto;" target="D">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eEF" edge="1" parent="1" source="E" style="edgeStyle=none;rounded=0;html=1;strokeColor=#5A6472;strokeWidth=1.7;endArrow=classicThin;endFill=1;endSize=9;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jettySize=auto;" target="F">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eFG" edge="1" parent="1" source="F" style="edgeStyle=none;rounded=0;html=1;strokeColor=#5A6472;strokeWidth=1.7;endArrow=classicThin;endFill=1;endSize=9;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jettySize=auto;" target="G">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eBE" edge="1" parent="1" source="B" style="edgeStyle=none;rounded=0;html=1;strokeColor=#5A6472;strokeWidth=1.7;endArrow=classicThin;endFill=1;endSize=9;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jettySize=auto;" target="E">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCF" edge="1" parent="1" source="C" style="edgeStyle=none;rounded=0;html=1;strokeColor=#5A6472;strokeWidth=1.7;endArrow=classicThin;endFill=1;endSize=9;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jettySize=auto;" target="F">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eDG" edge="1" parent="1" source="D" style="edgeStyle=none;rounded=0;html=1;strokeColor=#5A6472;strokeWidth=1.7;endArrow=classicThin;endFill=1;endSize=9;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jettySize=auto;" target="G">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="caprule" parent="1" style="shape=line;strokeColor=#C7CDD6;strokeWidth=1;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="1180" x="70" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="caption" parent="1" style="text;html=1;align=left;verticalAlign=top;strokeColor=none;fillColor=none;whiteSpace=wrap;" value="&lt;span style=&quot;font-size:11px;color:#5A6472;&quot;&gt;&lt;b style=&quot;color:#33404F;&quot;&gt;Figure.&lt;/b&gt; Daily PPFD/DLI logs, selected camera images, and harvest measurements are merged by date, replicate, treatment, cultivar, and camera pair.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="34" width="1180" x="70" y="562" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

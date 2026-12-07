@@ -1,0 +1,87 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Replicate Treatment Maps" id="rep-maps-1">
+    <mxGraphModel dx="1100" dy="700" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ================= REPLICATE 1 ================= -->
+        <mxCell id="r1title" value="Replicate 1 camera/treatment map" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="474" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Row 1 -->
+        <mxCell id="r1b1" value="&lt;b style=&quot;font-size:15px&quot;&gt;Always On&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C01-C02&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#4A7FB5;strokeColor=#3A6A9E;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1b2" value="&lt;b style=&quot;font-size:15px&quot;&gt;Peak 4:30&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C03-C04&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#B07CA8;strokeColor=#9C6894;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="202" y="90" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1b3" value="&lt;b style=&quot;font-size:15px&quot;&gt;Prediction&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C05-C06&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#5BA45B;strokeColor=#4C8C4C;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="364" y="90" width="150" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Central aisle dashed line -->
+        <mxCell id="r1line" value="" style="endArrow=none;html=1;dashed=1;dashPattern=6 6;strokeColor=#9A9A9A;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="205" as="sourcePoint" />
+            <mxPoint x="514" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r1aisle" value="central aisle / block direction" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontColor=#6E6E6E;labelBackgroundColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="207" y="195" width="140" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Row 2 -->
+        <mxCell id="r1b4" value="&lt;b style=&quot;font-size:15px&quot;&gt;Peak 11&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C07-C08&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#D9544F;strokeColor=#C24540;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="230" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1b5" value="&lt;b style=&quot;font-size:15px&quot;&gt;Heuristic&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C09-C10&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E89826;strokeColor=#CE8418;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="202" y="230" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1b6" value="&lt;b style=&quot;font-size:15px&quot;&gt;Always Off&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C11-C12&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#868686;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="364" y="230" width="150" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- ================= REPLICATE 2 ================= -->
+        <mxCell id="r2title" value="Replicate 2 camera/treatment map" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="655" y="30" width="474" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Row 1 -->
+        <mxCell id="r2b1" value="&lt;b style=&quot;font-size:15px&quot;&gt;Always Off&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C01-C02&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#868686;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="655" y="90" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2b2" value="&lt;b style=&quot;font-size:15px&quot;&gt;Peak 11&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C03-C04&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#D9544F;strokeColor=#C24540;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="817" y="90" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2b3" value="&lt;b style=&quot;font-size:15px&quot;&gt;Heuristic&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C05-C06&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E89826;strokeColor=#CE8418;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="979" y="90" width="150" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Central aisle dashed line -->
+        <mxCell id="r2line" value="" style="endArrow=none;html=1;dashed=1;dashPattern=6 6;strokeColor=#9A9A9A;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="655" y="205" as="sourcePoint" />
+            <mxPoint x="1129" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2aisle" value="central aisle / block direction" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontColor=#6E6E6E;labelBackgroundColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="822" y="195" width="140" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Row 2 -->
+        <mxCell id="r2b4" value="&lt;b style=&quot;font-size:15px&quot;&gt;Peak 4:30&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C07-C08&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#B07CA8;strokeColor=#9C6894;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="655" y="230" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2b5" value="&lt;b style=&quot;font-size:15px&quot;&gt;Prediction&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C09-C10&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#5BA45B;strokeColor=#4C8C4C;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="817" y="230" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r2b6" value="&lt;b style=&quot;font-size:15px&quot;&gt;Always On&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;C11-C12&lt;/span&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#4A7FB5;strokeColor=#3A6A9E;fontColor=#FFFFFF;verticalAlign=middle;align=center;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="979" y="230" width="150" height="90" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
